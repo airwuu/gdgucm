@@ -30,11 +30,21 @@ export default function ProjectCard({ slug, title, description, tags, image = 'b
             style={{ animationDelay: `${delay}ms` }}
         >
             {/* 16:9 Image Placeholder / Gradient */}
-            <div className={`w-full aspect-video ${image} relative overflow-hidden flex items-center justify-center`}>
-                <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300"></div>
+            <div className="w-full aspect-video relative overflow-hidden flex items-center justify-center bg-[var(--muted)]">
+                {(image?.startsWith('http') || image?.startsWith('/')) ? (
+                    <img
+                        src={image}
+                        alt={title}
+                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                ) : (
+                    <div className={`w-full h-full ${image}`} />
+                )}
+
+                <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-300 pointer-events-none"></div>
 
                 {/* Status Badge - Top Right */}
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-4 z-20">
                     <span className={`px-3 py-1 rounded-full text-xs font-bold border backdrop-blur-md ${statusColor}`}>
                         {statusLabel}
                     </span>

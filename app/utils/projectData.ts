@@ -24,12 +24,12 @@ export interface Project {
 export const projects: Project[] = [
     {
         id: 1,
-        slug: "neon-fintech-dashboard",
-        title: "Neon Fintech Dashboard",
-        shortDescription: "Real-time crypto and stock visualization dashboard with WebGL charts.",
-        description: "A high-performance financial analytics platform designed for real-time data visualization. Utilizing WebGL for charting allows for rendering thousands of data points without UI lag, ensuring traders miss nothing.",
-        tags: ["React 18", "WebGL", "D3.js", "Tailwind"],
-        image: "bg-gradient-to-br from-purple-600 to-blue-600",
+        slug: "ucmmm",
+        title: "ucmmm",
+        shortDescription: "An open-source improved dining hall website by UC Merced students for UC Merced students",
+        description: "ucmmm is an open-source menu website that improves on the official UC Merced dining website. Better UX, Crowd-sourcing, themes, etc.",
+        tags: ["React", "Next.js", "Cloudflare", "Tailwind"],
+        image: "https://private-user-images.githubusercontent.com/77591592/387089249-854749c8-cad6-4bb0-8733-86c3c4b2e07f.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjQ5NzUwMDksIm5iZiI6MTc2NDk3NDcwOSwicGF0aCI6Ii83NzU5MTU5Mi8zODcwODkyNDktODU0NzQ5YzgtY2FkNi00YmIwLTg3MzMtODZjM2M0YjJlMDdmLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMjA1VDIyNDUwOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ0MjBlOWNiYjBhZWJkNGYxMDZiNjk1YzU5YmY0MzA0MDBhYjZkNDQ0YjAwZDY3ZjE2M2U1NTI0NWVkOWZlMGUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.M0Wm93p1F9FYxlIDkA6OM4BwqXIsg7Y5eYFOKSfLSCs", // placeholder coding image
         challenge: "Rendering 50,000+ data points in real-time while maintaining 60fps on low-end devices was the primary bottleneck. Traditional DOM-based charting libraries caused significant frame drops.",
         solution: "I implemented a custom WebGL renderer using Three.js to offload calculation to the GPU. Data aggregation was moved to a Web Worker to prevent main-thread blocking during high-frequency updates.",
         outcome: "Achieved a stable 60fps even during volatility spikes, with a 90% reduction in memory usage compared to the legacy implementation.",
@@ -38,8 +38,8 @@ export const projects: Project[] = [
             { label: "Data Points", value: "50k+" },
             { label: "Latency", value: "<100ms" }
         ],
-        liveJson: "#",
-        repoUrl: "#",
+        liveJson: "https://ucmmm.com",
+        repoUrl: "https://github.com/airwuu/ucmmm",
         status: 'finished',
         lastEdited: '2024-11-15'
     },

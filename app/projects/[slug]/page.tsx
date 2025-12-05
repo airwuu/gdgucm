@@ -47,8 +47,18 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
 
                 {/* Main Content (Left) */}
                 <div className="md:col-span-8 space-y-16">
-                    {/* Image Hero (Placeholder for now) */}
-                    <div className={`w-full aspect-video rounded-3xl ${project.image} shadow-xl`}></div>
+                    {/* Image Hero */}
+                    <div className="w-full aspect-video rounded-3xl overflow-hidden shadow-xl relative bg-[var(--muted)]">
+                        {(project.image?.startsWith('http') || project.image?.startsWith('/')) ? (
+                            <img
+                                src={project.image}
+                                alt={project.title}
+                                className="w-full h-full object-cover"
+                            />
+                        ) : (
+                            <div className={`w-full h-full ${project.image}`} />
+                        )}
+                    </div>
 
                     <div>
                         <h3 className="text-2xl font-bold mb-4 text-[var(--foreground)]">The Challenge</h3>
@@ -80,12 +90,16 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
                         </div>
 
                         <div className="mt-8 pt-8 border-t border-[var(--border)] flex flex-col gap-3">
-                            <button className="w-full py-3 bg-[var(--foreground)] text-[var(--background)] rounded-full font-bold hover:bg-[var(--accent)] transition-colors">
-                                Launch Live Demo
-                            </button>
-                            <button className="w-full py-3 bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] rounded-full font-bold hover:bg-[var(--muted)] transition-colors">
-                                View Source Code
-                            </button>
+                            <a href={project.liveJson}>
+                                <button className="w-full py-3 bg-[var(--foreground)] text-[var(--background)] rounded-full font-bold hover:bg-[var(--accent)] transition-colors">
+                                    Launch Live Demo
+                                </button>
+                            </a>
+                            <a href={project.repoUrl}>
+                                <button className="w-full py-3 bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] rounded-full font-bold hover:bg-[var(--muted)] transition-colors">
+                                    View Source Code
+                                </button>
+                            </a>
                         </div>
                     </div>
                 </div>
