@@ -30,13 +30,13 @@ export const projects: Project[] = [
         description: "ucmmm is an open-source menu website that improves on the official UC Merced dining website. Better UX, Crowd-sourcing, themes, etc.",
         tags: ["React", "Next.js", "Cloudflare", "Tailwind"],
         image: "https://private-user-images.githubusercontent.com/77591592/387089249-854749c8-cad6-4bb0-8733-86c3c4b2e07f.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjQ5NzUwMDksIm5iZiI6MTc2NDk3NDcwOSwicGF0aCI6Ii83NzU5MTU5Mi8zODcwODkyNDktODU0NzQ5YzgtY2FkNi00YmIwLTg3MzMtODZjM2M0YjJlMDdmLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMjA1VDIyNDUwOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ0MjBlOWNiYjBhZWJkNGYxMDZiNjk1YzU5YmY0MzA0MDBhYjZkNDQ0YjAwZDY3ZjE2M2U1NTI0NWVkOWZlMGUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.M0Wm93p1F9FYxlIDkA6OM4BwqXIsg7Y5eYFOKSfLSCs", // placeholder coding image
-        challenge: "Rendering 50,000+ data points in real-time while maintaining 60fps on low-end devices was the primary bottleneck. Traditional DOM-based charting libraries caused significant frame drops.",
-        solution: "I implemented a custom WebGL renderer using Three.js to offload calculation to the GPU. Data aggregation was moved to a Web Worker to prevent main-thread blocking during high-frequency updates.",
-        outcome: "Achieved a stable 60fps even during volatility spikes, with a 90% reduction in memory usage compared to the legacy implementation.",
+        challenge: "Checking the status of a dining hall is just not time efficient! Comparing each dining hall can take up to 3 minutes, with over 20 clicks! Sometimes, the menu isn't even accurate, especially when they run out of food! ",
+        solution: "The solution is simple. With a better approach at UI/UX, you can see what is available at each dining hall side by side in real-time, without lifting a finger! Users can report missing food items, enabling crowdsourced information to keep the website up-to-date.",
+        outcome: "Viewing the menu is now easy, as we cut out all the fluff in the menu description. No more clicking, and definitely no more walking to the dining hall only to find out that they ran out of chicken tenders!",
         stats: [
-            { label: "Performance", value: "60fps" },
-            { label: "Data Points", value: "50k+" },
-            { label: "Latency", value: "<100ms" }
+            { label: "Lead", value: "Aaron Wu" },
+            { label: "Contributers", value: "4" },
+            { label: "Maintenance Status", value: "Low" }
         ],
         liveJson: "https://ucmmm.com",
         repoUrl: "https://github.com/airwuu/ucmmm",

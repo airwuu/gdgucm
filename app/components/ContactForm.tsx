@@ -76,7 +76,7 @@ export default function ContactForm() {
                     <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path></svg>
                 </div>
                 <h3 className="text-2xl font-bold text-white mb-2">Message Sent!</h3>
-                <p className="text-white/90">Thanks for reaching out. I'll get back to you soon.</p>
+                <p className="text-white/90">We recommend you also message us on Discord for the fastest response.</p>
             </div>
 
             <h3 className="text-3xl font-bold mb-8 text-[var(--foreground)]">Let's build something.</h3>
