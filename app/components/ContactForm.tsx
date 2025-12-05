@@ -89,7 +89,7 @@ export default function ContactForm() {
                 <button
                     type="submit"
                     disabled={formState === 'submitting'}
-                    className="bg-[var(--foreground)] text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-[var(--accent)] transition-colors duration-300 w-full md:w-auto disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                    className="bg-[var(--foreground)] text-[var(--background)] px-8 py-4 rounded-full font-bold text-lg hover:bg-[var(--accent)] transition-colors duration-300 w-full md:w-auto disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                 >
                     {formState === 'submitting' ? (
                         <>

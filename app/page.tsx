@@ -12,18 +12,21 @@ export default function Home() {
       <section className="bg-[var(--background)] relative z-0 py-24 px-4 border-t border-[var(--border)]">
         <div className="max-w-4xl mx-auto relative z-10">
           <h2 className="text-3xl font-bold mb-10 text-[var(--foreground)]">
-            About Me
+            About Us
           </h2>
           <div className="text-lg md:text-xl leading-relaxed text-[var(--muted-foreground)]">
             <p className="mb-6">
-              I am a Senior Frontend Engineer obsessed with the intersection of design and performance.
-              Started my journey hacking CSS on Neopets, now I architect large-scale design systems and
-              high-performance 3D visualizers for the modern web.
+              Our GDG on Campus chapter acts as a project accelerator - in other words, we help you make projects by offering mentorship, connecting you with like-minded teammates, and keeping you accountable along the way.
             </p>
             <p>
-              My philosophy is simple: <strong>Make it fast, make it accessible, make it beautiful.</strong>
-              If an animation runs at 59fps, it needs to be optimized. If a button isn&apos;t reachable via keyboard,
-              broaden the scope.
+              <br></br>
+              Our community is built on three core goals:
+              <br></br>
+              1. Fostering a community around tech
+              <br></br>
+              2. Learning skills that help us grow and create
+              <br></br>
+              3. Building cool projects
             </p>
           </div>
         </div>
@@ -48,7 +51,7 @@ export default function Home() {
       </section>
 
       {/* Section D: Experience */}
-      <section className="bg-[var(--background)] py-24 px-4 border-t border-[var(--border)] pb-40">
+      {/* <section className="bg-[var(--background)] py-24 px-4 border-t border-[var(--border)] pb-40">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-12 text-[var(--foreground)]">Experience</h2>
           <div className="space-y-12">
@@ -72,7 +75,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
       {/* Section E: Contact */}
       <section id="contact" className="bg-[var(--background)] py-24 px-4 border-t border-[var(--border)]">
         <div className="max-w-4xl mx-auto">
