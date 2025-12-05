@@ -17,6 +17,8 @@ export interface Project {
     stats: ProjectStats[];
     liveJson?: string; // Optional link
     repoUrl?: string; // Optional link
+    status: 'in-progress' | 'finished';
+    lastEdited: string; // ISO Date string YYYY-MM-DD
 }
 
 export const projects: Project[] = [
@@ -37,7 +39,9 @@ export const projects: Project[] = [
             { label: "Latency", value: "<100ms" }
         ],
         liveJson: "#",
-        repoUrl: "#"
+        repoUrl: "#",
+        status: 'finished',
+        lastEdited: '2024-11-15'
     },
     {
         id: 2,
@@ -56,7 +60,9 @@ export const projects: Project[] = [
             { label: "Inference", value: "0.5s" }
         ],
         liveJson: "#",
-        repoUrl: "#"
+        repoUrl: "#",
+        status: 'in-progress',
+        lastEdited: '2024-12-01'
     },
     {
         id: 3,
@@ -75,7 +81,9 @@ export const projects: Project[] = [
             { label: "Load Time", value: "1.2s" }
         ],
         liveJson: "#",
-        repoUrl: "#"
+        repoUrl: "#",
+        status: 'finished',
+        lastEdited: '2023-08-20'
     },
     {
         id: 4,
@@ -94,6 +102,198 @@ export const projects: Project[] = [
             { label: "Tech", value: "WASM" }
         ],
         liveJson: "#",
-        repoUrl: "#"
+        repoUrl: "#",
+        status: 'finished',
+        lastEdited: '2022-05-10'
+    },
+    {
+        id: 5,
+        slug: "eco-tracker-mobile",
+        title: "EcoTracker Mobile",
+        shortDescription: "Carbon footprint tracking app with gamified challenges.",
+        description: "A cross-platform mobile application that helps users track their daily carbon emissions and complete sustainability challenges.",
+        tags: ["React Native", "Firebase", "Redux"],
+        image: "bg-gradient-to-br from-green-400 to-lime-600",
+        challenge: "Syncing data across devices while offline was critical for user retention in areas with poor connectivity.",
+        solution: "Implemented offline-first architecture using RxDB and background sync tasks.",
+        outcome: "Reached 10k users in first month.",
+        stats: [
+            { label: "Users", value: "10k+" },
+            { label: "Rating", value: "4.8" },
+            { label: "Offline", value: "Yes" }
+        ],
+        status: 'finished',
+        lastEdited: '2023-11-05'
+    },
+    {
+        id: 6,
+        slug: "defi-exchange-ui",
+        title: "DeFi Exchange UI",
+        shortDescription: "Decentralized exchange interface with complex state management.",
+        description: "A clean, responsive interface for a new decentralized exchange protocol, focusing on clarity and transaction safety.",
+        tags: ["Vue 3", "Ethers.js", "Pinia"],
+        image: "bg-gradient-to-br from-indigo-500 to-purple-700",
+        challenge: "Handling hundreds of real-time price modifications per second without re-rendering the entire DOM.",
+        solution: "Used fine-grained reactivity in Vue 3 to update only changed price cells.",
+        outcome: "Ultra-low latency UI updates.",
+        stats: [
+            { label: "Updates", value: "100/s" },
+            { label: "Pairs", value: "200+" },
+            { label: "Render", value: "<16ms" }
+        ],
+        status: 'in-progress',
+        lastEdited: '2024-12-03'
+    },
+    {
+        id: 7,
+        slug: "neural-network-viz",
+        title: "Neural Network Viz",
+        shortDescription: "Interactive educational tool for understanding backpropagation.",
+        description: "An educational visualization tool that walks students through the math of backpropagation in neural networks.",
+        tags: ["Svelte", "D3.js", "MathJax"],
+        image: "bg-gradient-to-br from-red-500 to-orange-500",
+        challenge: "Visualizing high-dimensional gradient descent in a 2D interface intuitively.",
+        solution: "Created interactive 2D slices of the loss landscape that users can manipulate.",
+        outcome: "Used by university course for ML intro.",
+        stats: [
+            { label: "Users", value: "500+" },
+            { label: "Complexity", value: "High" },
+            { label: "Visuals", value: "Interactive" }
+        ],
+        status: 'finished',
+        lastEdited: '2023-04-15'
+    },
+    {
+        id: 8,
+        slug: "smart-home-hub",
+        title: "Smart Home Hub",
+        shortDescription: "IoT dashboard for managing varying smart home devices.",
+        description: "A centralized dashboard to control lights, locks, and thermostats from different manufacturers.",
+        tags: ["React", "Node.js", "MQTT"],
+        image: "bg-gradient-to-br from-slate-600 to-zinc-800",
+        challenge: "Unifying incompatible protocols into a single UI.",
+        solution: "Built a Node.js middleware layer that normalizes MQTT and HTTP payloads.",
+        outcome: "Seamless control of 5+ brands.",
+        stats: [
+            { label: "Devices", value: "50+" },
+            { label: "Protocols", value: "3" },
+            { label: "Latency", value: "Low" }
+        ],
+        status: 'finished',
+        lastEdited: '2024-01-20'
+    },
+    {
+        id: 9,
+        slug: "algo-trading-bot",
+        title: "Algo Trading Bot",
+        shortDescription: "Python-based trading bot with backtesting engine.",
+        description: "A backend system for executing trade strategies based on technical indicators.",
+        tags: ["Python", "Pandas", "Docker"],
+        image: "bg-gradient-to-br from-blue-800 to-cyan-600",
+        challenge: " ensuring execution speed and reliability.",
+        solution: "Optimized pandas operations and used async execution.",
+        outcome: "Profitable backtests.",
+        stats: [
+            { label: "Sharpe", value: "2.1" },
+            { label: "Drawdown", value: "-15%" },
+            { label: "Speed", value: "Fast" }
+        ],
+        status: 'in-progress',
+        lastEdited: '2024-12-04'
+    },
+    {
+        id: 10,
+        slug: "virtual-event-platform",
+        title: "Virtual Event Platform",
+        shortDescription: "Video conferencing and virtual stage for online conferences.",
+        description: "A WebRTC-based platform for hosting large scale virtual events.",
+        tags: ["WebRTC", "Socket.io", "Redis"],
+        image: "bg-gradient-to-br from-violet-600 to-fuchsia-600",
+        challenge: "Scaling to thousands of concurrent users.",
+        solution: "Implemented SFU (Selective Forwarding Unit) architecture.",
+        outcome: "Hosted event for 2k attendees.",
+        stats: [
+            { label: "Users", value: "2k" },
+            { label: "Uptime", value: "99.9%" },
+            { label: "Video", value: "HD" }
+        ],
+        status: 'finished',
+        lastEdited: '2023-09-10'
+    },
+    {
+        id: 11,
+        slug: "inventory-manager",
+        title: "Inventory Manager",
+        shortDescription: "SaaS for small business inventory tracking.",
+        description: "A clean dashboard for tracking stock levels, orders, and suppliers.",
+        tags: ["Next.js", "PostgreSQL", "Prisma"],
+        image: "bg-gradient-to-br from-cyan-500 to-blue-500",
+        challenge: "handling complex multi-warehouse logic.",
+        solution: "Normalized database schema and efficient queries.",
+        outcome: "Adopted by 3 local businesses.",
+        stats: [
+            { label: "SKUs", value: "10k" },
+            { label: "Trans", value: "Daily" },
+            { label: "Warehouses", value: "Multi" }
+        ],
+        status: 'finished',
+        lastEdited: '2024-03-01'
+    },
+    {
+        id: 12,
+        slug: "portfolio-v1",
+        title: "Portfolio V1",
+        shortDescription: "My first portfolio site derived from HTML/CSS.",
+        description: "Nostalgic look at my first attempt at a personal website.",
+        tags: ["HTML", "CSS", "jQuery"],
+        image: "bg-gradient-to-br from-gray-400 to-gray-600",
+        challenge: "Learning basics of web dev.",
+        solution: "Lots of trial and error.",
+        outcome: "It worked!",
+        stats: [
+            { label: "Year", value: "2018" },
+            { label: "Tech", value: "Basic" },
+            { label: "Love", value: "High" }
+        ],
+        status: 'finished',
+        lastEdited: '2019-01-01'
+    },
+    {
+        id: 13,
+        slug: "weather-widget-pro",
+        title: "Weather Widget Pro",
+        shortDescription: "Embeddable weather widget for blogs.",
+        description: "A lightweight script for adding local weather to any site.",
+        tags: ["Vanilla JS", "API", "CSS"],
+        image: "bg-gradient-to-br from-sky-300 to-sky-500",
+        challenge: "Keeping file size under 10kb.",
+        solution: "No libraries, pure logic.",
+        outcome: "Used on 50+ blogs.",
+        stats: [
+            { label: "Size", value: "8kb" },
+            { label: "Installs", value: "50+" },
+            { label: "Rating", value: "5/5" }
+        ],
+        status: 'finished',
+        lastEdited: '2021-06-15'
+    },
+    {
+        id: 14,
+        slug: "task-cli",
+        title: "Task CLI",
+        shortDescription: "Command line project manager for developers.",
+        description: "Rust-based CLI for managing local todo lists.",
+        tags: ["Rust", "CLI", "Terminal"],
+        image: "bg-gradient-to-br from-neutral-800 to-neutral-900",
+        challenge: "Cross-platform terminal coloring.",
+        solution: "Crate usage for ANSI codes.",
+        outcome: "Fastest way to track tasks.",
+        stats: [
+            { label: "Speed", value: "Instant" },
+            { label: "Space", value: "<5mb" },
+            { label: "Input", value: "Keyboard" }
+        ],
+        status: 'in-progress',
+        lastEdited: '2024-12-05'
     }
 ];

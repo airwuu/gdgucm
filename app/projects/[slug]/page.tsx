@@ -95,9 +95,8 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
             {/* Next Project (Simple Navigation) */}
             <section className="border-t border-[var(--border)] py-20 bg-[var(--background)]">
                 <div className="max-w-4xl mx-auto text-center">
-                    <h4 className="text-[var(--muted-foreground)] mb-4 font-medium uppercase tracking-widest">Next Project</h4>
-                    <Link href="/projects" className="text-3xl md:text-5xl font-bold hover:text-[var(--accent)] transition-colors inline-flex items-center gap-4 group">
-                        View All Works
+                    <Link href="/projects" className="text-[var(--muted-foreground)] mb-4 font-medium uppercase tracking-widest text-2xl md:text-3xl hover:text-[var(--accent)] transition-colors inline-flex items-center gap-4 group">
+                        Back To Projects
                         <svg className="w-8 h-8 md:w-12 md:h-12 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                     </Link>
                 </div>
